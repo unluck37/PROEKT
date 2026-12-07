@@ -21,9 +21,11 @@ public class Main {
         printStudents(students, 2);
         printStudents(students, 3);
     }
+
     public static void removeStudents(Set<Student> students) {
         students.removeIf(student -> student.getAverageGrade() < 3);
     }
+
     public static void transferStudents(Set<Student> students) {
         for (Student student : students) {
             if (student.getAverageGrade() >= 3) {
@@ -31,6 +33,7 @@ public class Main {
             }
         }
     }
+
     public static void printStudents(Set<Student> students, int course) {
         System.out.println("Студенты " + course + " курса:");
 

@@ -15,18 +15,23 @@ public class Student {
         this.course = course;
         this.grades = grades;
     }
+
     public String getName() {
         return name;
     }
+
     public String getGroup() {
         return group;
     }
+
     public int getCourse() {
         return course;
     }
+
     public void setCourse(int course) {
         this.course = course;
     }
+
     public double getAverageGrade() {
         if (grades.isEmpty()) {
             return 0;
